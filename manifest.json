@@ -1,0 +1,48 @@
+{
+    "@context": "https://w3id.org/security/v2",
+    "type": "RepoManifest",
+    "issuer": "did:cid:bagaaieratn3qejd6mr4y2bk3nliriafoyeftt74tkl7il6bbvakfdupahkla",
+    "created": "2026-02-05T16:22:22Z",
+    "repository": "https://github.com/hexdaemon/mempool-lightning-skill",
+    "files": [
+        {
+            "path": "./scripts/mempool-fees.sh",
+            "sha256": "45697304d095de4a69433bc1d211ab3bdecc812afbf02fe5950007d68bc9a35d"
+        },
+        {
+            "path": "./scripts/mempool-ln-channels.sh",
+            "sha256": "7bd6fbab6db4793cd9119115f6dd5e0200c69405886cc1aa8564b8327a9ed002"
+        },
+        {
+            "path": "./scripts/mempool-ln-diff.sh",
+            "sha256": "e42d991f299fc9c3c30aada1e22aad1573e3c3a5ac9f0a60b07fab0acfbde989"
+        },
+        {
+            "path": "./scripts/mempool-ln-node.sh",
+            "sha256": "4b1fbc7f5ea6dc56a355dd9fb43b3c27b64041ef8e97226b4a642dc0368c2aab"
+        },
+        {
+            "path": "./scripts/mempool-outspend.sh",
+            "sha256": "0a507db2e49fcdb8c9f7106e435bc3a0b6aa4628613d1a12e7511981b471ae6e"
+        },
+        {
+            "path": "./scripts/mempool-tx.sh",
+            "sha256": "9967ff8b21dd2d982e0f0a5b10cde143dbf6bee026cb0f66cef4cd003ae0cf8f"
+        },
+        {
+            "path": "./scripts/sign-repo.sh",
+            "sha256": "58c041434b6f71130e8bc4b6e03eba8b3abdf097485febad43bb60b0809f5ba4"
+        },
+        {
+            "path": "./SKILL.md",
+            "sha256": "1bdfd07243d4a5d4ad8afdc3e0015216b17693e7adaf608e5d7409f3690fae33"
+        }
+    ],
+    "proof": {
+        "type": "EcdsaSecp256k1Signature2019",
+        "created": "2026-02-05T16:22:24.135Z",
+        "verificationMethod": "did:cid:bagaaierajrr7k6izcrdfwqxpgtrobflsv5oibymfnthjazkkokaugszyh4ka#key-1",
+        "proofPurpose": "assertionMethod",
+        "proofValue": "MkzZNaRTwCWDBwiHKqxOHghQkwdDOjJJ6LCRipYXUX94dZclZuf1ntwByM8BV0kDOqcwo6wVZbRIQ7brYpOVyA"
+    }
+}
